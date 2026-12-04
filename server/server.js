@@ -2,7 +2,7 @@ const express = require('express');
 const cors = require('cors'); 
 
 const app =express();
-app.use(cors( { origin: ['https://https://ticket-monitor-dashboard.vercel.app/', 'http://localhost:3000'] } )); // Allow requests from the frontend
+app.use(cors( { origin: ['https://ticket-monitor-dashboard-a9jy-1854iptp3.vercel.app/', 'http://localhost:3000'] } )); // Allow requests from the frontend
 app.get('/api/tickets', (req, res) => {
     res.json( [
     {
