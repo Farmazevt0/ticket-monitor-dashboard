@@ -6,12 +6,12 @@ interface Ticket {
   route: string;
   date: string;
   status: string;
-}
+}git 
 export default function Dashboard() {
 const [tickets, setTickets] = useState<Ticket[]>([]);
 
   useEffect(() => {
-  fetch("http://localhost:5000/api/tickets")
+  fetch("https://ticket-monitor-dashboard.onrender.com/api/tickets")
   .then((res) => res.json())
   .then((data) => setTickets(data))
   .catch((error) => console.error("Error fetching tickets:", error));
