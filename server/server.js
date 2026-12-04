@@ -2,7 +2,7 @@ const express = require('express');
 const cors = require('cors'); 
 
 const app =express();
-app.use(cors({ origin: 'https://ticket-monitor-dashboard.onrender.com' })); // Allow requests from the frontend
+app.use(cors( { origin: ['https://ticket-monitor-dashboard-a9jy-chi.vercel.app/', 'http://localhost:3000'] } )); // Allow requests from the frontend
 app.get('/api/tickets', (req, res) => {
     res.json( [
     {
