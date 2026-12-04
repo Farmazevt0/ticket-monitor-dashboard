@@ -6,7 +6,7 @@ interface Ticket {
   route: string;
   date: string;
   status: string;
-}git 
+}
 export default function Dashboard() {
 const [tickets, setTickets] = useState<Ticket[]>([]);
 
