@@ -54,10 +54,12 @@ const [tickets, setTickets] = useState<Ticket[]>([]);
         </div>  
 
         {filteredTickets.map((ticket) => (
-            <div key={ticket.id} className="bg-white p-4 rounded shadow text-gray-800">
+            <div key={ticket.id} className="bg-white p-6 rounded-xl shadow-lg text-gray-800 space-y-3 ">
                 <p>Route: {ticket.route}</p>
                 <p>Date: {ticket.date}</p>
-                <p>Status: {ticket.status}</p>
+                <p className={ticket.status === "In Transit" ? "text-blue-500" : "text-green-500"}>
+                  Status: {ticket.status}
+                </p>
             </div>
         ))}
     </div>
